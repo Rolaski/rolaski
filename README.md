@@ -1,73 +1,78 @@
-<h1 align="center">Hi 👋, I'm Jakub Jakubowski</h1>
-<h3 align="center">IT Administrator @ Bosch | PLM Systems | AI & Automation Enthusiast</h3>
+<p><img src="assets/banner.svg" alt="Jakub Jakubowski: automation, data and machine learning" width="100%"></p>
 
-<p align="center">
-🚀 Bridging IT infrastructure with AI and automation
-</p>
+IT Systems Administrator at Bosch, working on Teamcenter PLM and automation. I'm also doing a master's in machine learning and AI. Most of what's here comes from my studies and free time.
 
----
+### Projects
 
-## 👨‍💻 About Me
+<img src="assets/trenersi.svg" alt="" height="28" align="absmiddle">&nbsp; **[TrenerSI](https://github.com/Rolaski/TrenerSI)**<br>
+A web app for learning machine learning by doing it: pick a dataset, prepare it, train a model and see how it performs. My engineering thesis, built solo, with models from decision trees to LSTMs.
 
-- 💼 IT Administrator at **Bosch**  
-- 🏭 Working with **PLM systems (Teamcenter)**, Solid Edge, Autodesk Inventor  
-- ⚙️ Automating IT processes using **PowerShell & Bash**  
-- 🌱 Learning **Machine Learning, Python for Data Science, Azure DevOps**  
-- ☁️ Interested in **Microsoft Azure & cloud solutions**  
-- 🎓 Engineering thesis:  
-  👉 **[TrenerSI – Intelligent Machine Learning Platform](https://github.com/Rolaski/TrenerSI)**  
+<img src="assets/hotel-desk-ai.svg" alt="" height="28" align="absmiddle">&nbsp; **[Hotel Desk AI](https://github.com/Rolaski/Hotel-desk-ai)** (in progress)<br>
+A voice assistant for hotel receptions that will talk to guests in their own language, while regular code, not the model, enforces prices and rules. Team of five; I built the website and reception panel, which currently run on sample data.
 
----
+<img src="assets/blood-cells.svg" alt="" height="28" align="absmiddle">&nbsp; **[White blood cell segmentation](https://github.com/MichalGrzegorski/White_blood_cell_identification)**<br>
+Finds the nucleus and cytoplasm of white blood cells in microscope images. Team of three; I compared two methods against hand-drawn masks. The better one scored a Dice of 0.96 for nuclei and 0.92 for whole cells.
 
-## 🚀 Projects
+<img src="assets/beathunter.svg" alt="" height="28" align="absmiddle">&nbsp; **[BeatHunter](https://github.com/Rolaski/BeatHunter)**<br>
+A music quiz I play with friends: name the song from as little as half a second. Everyone answers on their phone while the TV plays the music and updates the scores live. It forgives typos, but not bad taste.
 
-- 🧠 **Featured:** [TrenerSI – Intelligent Machine Learning Platform](https://github.com/Rolaski/TrenerSI)  
-- 🔭 Currently working on: [Wine Analysis](https://github.com/Rolaski/Wine-analysis)
+### At work
 
----
+- PowerShell automation that restarts failed Teamcenter workflows, but only those that haven't been retried yet
+- A scheduled pipeline that collects Dispatcher data and turns it into PDF reports for the team and management
+- In progress: an LLM assistant that answers questions about our Azure DevOps bugs and tasks, writes reports and helps add regression tests
 
-## 💬 Ask me about
+### Tech
 
-**PLM systems • Automation (PowerShell/Bash) • Python • Machine Learning**
+**Automation & DevOps**<br>
+<img src="assets/powershell.svg" alt="PowerShell" height="30">
+<img src="assets/bash.svg" alt="Bash" height="30">
+<img src="assets/azure-devops.svg" alt="Azure DevOps" height="30">
+<img src="assets/docker.svg" alt="Docker" height="30">
+<img src="assets/github-actions.svg" alt="GitHub Actions" height="30">
 
----
+**Data**<br>
+<img src="assets/python.svg" alt="Python" height="30">
+<img src="assets/pandas.svg" alt="pandas" height="30">
+<img src="assets/numpy.svg" alt="NumPy" height="30">
+<img src="assets/scipy.svg" alt="SciPy" height="30">
+<img src="assets/plotly.svg" alt="Plotly" height="30">
+<img src="assets/matplotlib.svg" alt="Matplotlib" height="30">
 
-## 🌐 Connect with me
+**Relational databases**<br>
+<img src="assets/postgresql.svg" alt="PostgreSQL" height="30">
+<img src="assets/mysql.svg" alt="MySQL" height="30">
+<img src="assets/sql-server.svg" alt="SQL Server" height="30">
+<img src="assets/oracle-pl-sql.svg" alt="Oracle PL/SQL" height="30">
+<img src="assets/sqlite.svg" alt="SQLite" height="30">
 
-<p align="left">
-<a href="https://www.linkedin.com/in/jakub-jakubowski-54076123b" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
-</a>
-<a href="https://www.facebook.com/kuba.jakubowski.9655/" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30" width="40" />
-</a>
-</p>
+**Non-relational databases**<br>
+<img src="assets/mongodb.svg" alt="MongoDB" height="30">
+<img src="assets/redis.svg" alt="Redis" height="30">
+<img src="assets/neo4j.svg" alt="Neo4j" height="30">
+<img src="assets/arangodb.svg" alt="ArangoDB" height="30">
 
----
+**Machine learning**<br>
+<img src="assets/scikit-learn.svg" alt="scikit-learn" height="30">
+<img src="assets/xgboost.svg" alt="XGBoost" height="30">
+<img src="assets/tensorflow.svg" alt="TensorFlow" height="30">
+<img src="assets/keras.svg" alt="Keras" height="30">
+<img src="assets/pytorch.svg" alt="PyTorch" height="30">
+<img src="assets/opencv.svg" alt="OpenCV" height="30">
 
-## 🛠️ Tech Stack
+**Apps**<br>
+<img src="assets/typescript.svg" alt="TypeScript" height="30">
+<img src="assets/react.svg" alt="React" height="30">
+<img src="assets/flask.svg" alt="Flask" height="30">
+<img src="assets/streamlit.svg" alt="Streamlit" height="30">
 
-### 🖥️ Systems & Tools
-`Teamcenter` • `Solid Edge` • `Autodesk Inventor`
+**PLM & CAD**<br>
+<img src="assets/teamcenter.svg" alt="Teamcenter" height="30">
+<img src="assets/autodesk-inventor.svg" alt="Autodesk Inventor" height="30">
+<img src="assets/solid-edge.svg" alt="Solid Edge" height="30">
 
-### ⚙️ Automation
-`PowerShell` • `Bash`
+### Contact
 
-### 🧠 AI / Data
-`Python` • `Pandas` • `Machine Learning`
+I'm interested in where ML, data and DevOps meet, and happy to talk about projects like that.
 
-### ☁️ Cloud & DevOps
-`Microsoft Azure` • `Azure DevOps`
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Rolaski&theme=tokyonight&hide_border=true" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Rolaski&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rolaski&theme=tokyonight&hide_border=true&layout=compact" />
-</p>
+<a href="https://www.linkedin.com/in/jakub-jakubowski-54076123b"><img src="assets/linkedin.svg" alt="Connect on LinkedIn" height="38"></a>
