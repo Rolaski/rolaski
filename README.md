@@ -29,6 +29,7 @@ A music quiz I play with friends: name the song from as little as half a second.
 <img src="assets/bash.svg" alt="Bash" height="30">
 <img src="assets/azure-devops.svg" alt="Azure DevOps" height="30">
 <img src="assets/docker.svg" alt="Docker" height="30">
+<img src="assets/kubernetes.svg" alt="Kubernetes" height="30">
 <img src="assets/github-actions.svg" alt="GitHub Actions" height="30">
 
 **Data**<br>
