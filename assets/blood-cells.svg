@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" role="img" aria-label="blood-cells"><title>blood-cells</title><style>.bg{fill:#f1f5f4;stroke:#d5dfdc}.tx{fill:#24312f}.mu{fill:#5a6b68}.ac{fill:#0f766e}.sa{stroke:#0f766e}.am{fill:#c2700c}.sm{stroke:#c2700c}.ln{stroke:#a9bab6}.mono{fill:#24312f}@media (prefers-color-scheme:dark){.bg{fill:#18211f;stroke:#2f3d3a}.tx{fill:#e3ebe9}.mu{fill:#9fb0ac}.ac{fill:#5cc7b8}.sa{stroke:#5cc7b8}.am{fill:#eba64a}.sm{stroke:#eba64a}.ln{stroke:#4a5c58}.mono{fill:#e3ebe9}}</style><rect class="bg" x=".5" y=".5" width="27" height="27" rx="7"/><svg x="6" y="6" width="16" height="16" viewBox="0 0 24 24" fill="none" class="sa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 18h8" />
+  <path d="M3 22h18" />
+  <path d="M14 22a7 7 0 1 0 0-14h-1" />
+  <path d="M9 14h2" />
+  <path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z" />
+  <path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" />
+</svg></svg>
